@@ -241,8 +241,8 @@ Enchanted Pages is a cozy corner for book lovers—a place to discover new reads
       <p><strong>Summary:</strong> Four students are accused of murdering their classmate Simon during detention. But one of them is lying, and they all have secrets. As they navigate the school's strict rules and the media's scrutiny, they must unravel the truth before one of them takes the fall.</p>
       <p><strong>Review:</strong> This book was really good. It was like a mystery and it was not predictable at all. For me, when books, especially mystery, are predictable, it kinda makes me lose interest. But this book was really good and would strongly recommend to read, especially if you liked A Good Girl's Guide To Murder. </p>
     </div>
-<div>
-  <h2>*The hunger game* by Suzanna Collins</h2>
+<div class="review">
+  <h2> 🏹❤️🔥The hunger game* by Suzanna Collins</h2>
   <p><strong>Genre:</strong>Young adult, fantasy, Dystopian</p>
   <p><strong>Rating:</strong><span class="rating">★★★★★</span></p>
   <p><strong>Summary:</strong>16-year-old Katniss Everdeen volunteers to take her younger sister's place in the annual Hunger Games, a televised fight to the death in a dystopian nation called Panem.</p>
